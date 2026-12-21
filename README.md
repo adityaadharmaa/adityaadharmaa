@@ -67,14 +67,14 @@
 ## 📌 Featured Projects (auto-updated)
 <!-- FEATURED_PROJECTS_START -->
 <div align="center">
+<a href="https://github.com/adityaadharmaa/creator-asset-studio">
+  <img src="https://github-readme-stats-seven-theta-91.vercel.app/api/pin/?username=adityaadharmaa&repo=creator-asset-studio&theme=tokyonight" height="120" loading="lazy" />
+  </as
 <a href="https://github.com/adityaadharmaa/adityaadharmaa">
   <img src="https://github-readme-stats-seven-theta-91.vercel.app/api/pin/?username=adityaadharmaa&repo=adityaadharmaa&theme=tokyonight" height="120" loading="lazy" />
   </as
 <a href="https://github.com/adityaadharmaa/nalarplay-web">
   <img src="https://github-readme-stats-seven-theta-91.vercel.app/api/pin/?username=adityaadharmaa&repo=nalarplay-web&theme=tokyonight" height="120" loading="lazy" />
-  </as
-<a href="https://github.com/adityaadharmaa/nalarplay-api">
-  <img src="https://github-readme-stats-seven-theta-91.vercel.app/api/pin/?username=adityaadharmaa&repo=nalarplay-api&theme=tokyonight" height="120" loading="lazy" />
   </as
 </div>
 <!-- FEATURED_PROJECTS_END -->
